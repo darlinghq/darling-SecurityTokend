@@ -20,9 +20,7 @@ add_compile_options(
 
 add_definitions(-w -DPRIVATE)
 
-mig(mig/tokend.defs
-	MIG_FLAGS "-cpp"
-)
+mig(mig/tokend.defs)
 
 add_darling_static_library(security_tokend_client FAT
 	SOURCES
